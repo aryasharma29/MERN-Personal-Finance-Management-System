@@ -40,7 +40,7 @@ Authentication:
 Clone the repository:
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/aryasharma29/Personal-Finance-Management-System.git
 ```
 
 Install the required packages:
