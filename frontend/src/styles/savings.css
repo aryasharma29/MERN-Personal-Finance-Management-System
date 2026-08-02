@@ -1,0 +1,364 @@
+.savings-page{
+
+    display:flex;
+    flex-direction:column;
+    gap:25px;
+
+}
+
+
+.page-header h1{
+
+    font-size:32px;
+    font-weight:600;
+
+}
+
+
+.page-header p{
+
+    color:var(--secondary-text);
+    margin-top:8px;
+
+}
+
+
+
+/* summary */
+
+.saving-summary{
+
+    display:grid;
+
+    grid-template-columns:repeat(4,1fr);
+
+    gap:20px;
+
+}
+
+
+.saving-card{
+
+    background:var(--card-color);
+    border:1px solid var(--border);
+    border-radius:12px;
+    padding:22px;
+    box-shadow:var(--shadow);
+
+}
+
+
+.saving-card p{
+
+    color:var(--secondary-text);
+
+}
+
+
+.saving-card h2{
+
+    margin-top:10px;
+    font-size:26px;
+
+}
+
+
+
+
+
+/* form */
+
+.saving-form{
+
+    background:var(--card-color);
+    border:1px solid var(--border);
+    padding:25px;
+    border-radius:12px;
+
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+
+}
+
+
+
+.saving-form input,
+.date-picker{
+
+    width:100%;
+
+    padding:12px;
+
+    background:#111827 !important;
+
+    color:white !important;
+
+    border:1px solid var(--border);
+
+    border-radius:8px;
+
+    font-size:15px;
+
+}
+
+
+
+.saving-form input::placeholder{
+
+    color:#94a3b8;
+
+}
+
+
+
+.saving-form input:focus,
+.date-picker:focus{
+
+    outline:none;
+
+    border-color:#f97316;
+
+    box-shadow:none;
+
+}
+
+
+
+/* remove blue autofill */
+
+.saving-form input:-webkit-autofill,
+.saving-form input:-webkit-autofill:hover,
+.saving-form input:-webkit-autofill:focus{
+
+    -webkit-text-fill-color:white;
+
+    -webkit-box-shadow:0 0 0px 1000px #111827 inset;
+
+}
+
+
+
+
+
+
+/* button */
+
+.primary-btn{
+
+    background:#f97316;
+
+    color:white;
+
+    border:none;
+
+    padding:12px 20px;
+
+    border-radius:8px;
+
+    cursor:pointer;
+
+    font-weight:600;
+
+}
+
+
+.primary-btn:hover{
+
+    background:#ea580c;
+
+}
+
+
+
+
+
+
+
+/* cards */
+
+.saving-list{
+
+    display:grid;
+
+    grid-template-columns:repeat(2,1fr);
+
+    gap:20px;
+
+}
+
+
+
+.saving-item{
+
+    background:var(--card-color);
+
+    border:1px solid var(--border);
+
+    border-radius:12px;
+
+    padding:22px;
+
+}
+
+
+
+.saving-top{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+}
+
+
+
+
+
+.edit-btn,
+.delete-btn{
+
+    border:none;
+
+    background:none;
+
+    cursor:pointer;
+
+    margin-left:12px;
+
+}
+
+
+.edit-btn{
+
+    color:#f97316;
+
+}
+
+
+.delete-btn{
+
+    color:#ef4444;
+
+}
+
+
+
+
+
+/* progress */
+
+.progress-bar{
+
+    width:100%;
+
+    height:10px;
+
+    background:#334155;
+
+    border-radius:10px;
+
+    overflow:hidden;
+
+    margin:15px 0;
+
+}
+
+.progress{
+
+    height:100%;
+
+    background:#22c55e;
+
+}
+
+.progress.warning{
+
+    background:#f97316;
+
+}
+
+.progress.danger{
+
+    background:#ef4444;
+
+}
+
+
+
+
+
+/* calendar */
+
+.react-datepicker{
+
+    background:#111827;
+
+    border:1px solid #334155;
+
+}
+
+
+
+.react-datepicker__header{
+
+    background:#111827;
+
+    border-bottom:1px solid #334155;
+
+}
+
+
+
+.react-datepicker__current-month,
+.react-datepicker__day-name,
+.react-datepicker__day{
+
+    color:white;
+
+}
+
+
+
+.react-datepicker__day:hover{
+
+    background:#f97316;
+
+    color:white;
+
+}
+
+
+
+.react-datepicker__day--selected{
+
+    background:#f97316 !important;
+
+    color:white;
+
+}
+
+
+
+
+
+
+
+@media(max-width:900px){
+
+    .saving-summary{
+
+        grid-template-columns:1fr;
+
+    }
+
+
+    .saving-list{
+
+        grid-template-columns:1fr;
+
+    }
+
+}
