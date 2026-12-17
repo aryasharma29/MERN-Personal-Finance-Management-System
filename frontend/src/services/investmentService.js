@@ -1,32 +1,23 @@
+import api from "./api";
 
-import axios from "axios";
-
-const API = `${import.meta.env.VITE_API_URL}/investments`;
-
-const config = () => {
-    return {
-        headers: {
-            Authorization: `Bearer ${localStorage.getItem("token")}`
-        }
-    };
-};
+const API = "/investments";
 
 export const getInvestments = async () => {
-    const res = await axios.get(API, config());
+    const res = await api.get(API);
     return res.data;
 };
 
 export const addInvestment = async (data) => {
-    const res = await axios.post(API, data, config());
+    const res = await api.post(API, data);
     return res.data;
 };
 
 export const updateInvestment = async (id, data) => {
-    const res = await axios.put(`${API}/${id}`, data, config());
+    const res = await api.put(`${API}/${id}`, data);
     return res.data;
 };
 
 export const deleteInvestment = async (id) => {
-    const res = await axios.delete(`${API}/${id}`, config());
+    const res = await api.delete(`${API}/${id}`);
     return res.data;
 };
